@@ -1,6 +1,6 @@
 # IT Support & Sysadmin to Cybersecurity Jobs
 
-193 jobs currently open in the US, Canada, UK, Ireland and Europe where the employer's own posting accepts IT support, help desk, systems administration, or network administration work. Updated twice a day from live employer postings, last on **December 30, 2026**. Closed jobs leave the list automatically.
+191 jobs currently open in the US, Canada, UK, Ireland and Europe where the employer's own posting accepts IT support, help desk, systems administration, or network administration work. Updated twice a day from live employer postings, last on **December 31, 2026**. Closed jobs leave the list automatically.
 
 ## Match your exact daily IT work (interactive tool)
 
@@ -90,7 +90,7 @@ Tick what you already do in IT (Active Directory / Entra ID, Microsoft 365, endp
 
 ## More employers welcoming IT backgrounds ([full list](by-it-background.md))
 
-176 jobs explicitly mention IT support, help desk, systems administration, or related IT experience in their own posting text. See [by-it-background.md](by-it-background.md) for the full list by region.
+174 jobs explicitly mention IT support, help desk, systems administration, or related IT experience in their own posting text. See [by-it-background.md](by-it-background.md) for the full list by region.
 
 ## Free tools for IT pros moving into security
 

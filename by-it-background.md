@@ -1,8 +1,8 @@
 # Security postings explicitly welcoming IT support and administration
 
-176 jobs open across the US, Canada, UK, Ireland and Europe that quote IT support, help desk, systems administration, or related IT work in their own text. Updated December 30, 2026. [Back to README](README.md).
+174 jobs open across the US, Canada, UK, Ireland and Europe that quote IT support, help desk, systems administration, or related IT work in their own text. Updated December 31, 2026. [Back to README](README.md).
 
-## United States (115)
+## United States (114)
 
 | Job | Employer | Where | Pay | What the employer accepts | Posted |
 | --- | --- | --- | --- | --- | --- |
@@ -110,7 +110,6 @@
 | [Analyst, Cybersecurity](https://cyberjobs.cc/jobs/analyst-cybersecurity-cd76b08daa9a?src=github-it-to-security) | Abacus | Remote in US |  | Minimum 2-3 years ’ experience in a security operations team, system engineering or technical security role | Sep 28 |
 | [Specialist, Network Security Analyst](https://cyberjobs.cc/jobs/specialist-network-security-analyst-a87936c16c2d?src=github-it-to-security) | Prudential Financial | Newark, NJ, USA | $89,000–$147,000/yr | Applied experience in cybersecurity, network engineering, security analytics, risk analysis, or a related technical dis… | Sep 21 |
 | [Junior Information System Security Officer](https://cyberjobs.cc/jobs/junior-information-system-security-officer-30ee23f55823?src=github-it-to-security) | MANTECH via hackajob | Fort Meade, United States |  | Experience or willingness to learn ISSO responsibilities | Sep 15 |
-| [Cyber Security Specialist I](https://cyberjobs.cc/jobs/cyber-security-specialist-i-771a215b2760?src=github-it-to-security) | Zachry Group | Stonington, CT +3 more |  | 0 to 2 years of experience in an engineering environment. | Sep 9 |
 | [Network Security Engineer](https://cyberjobs.cc/jobs/network-security-engineer-6aef8a6880c3?src=github-it-to-security) | Cerebras Systems | Sunnyvale, CA |  | 7+ years of experience in network security, network engineering, cloud security, or infrastructure security. | Sep 8 |
 | [Illumio Zero Trust Segmentation Platform Engineer - TS/SCI CI Poly](https://cyberjobs.cc/jobs/illumio-zero-trust-segmentation-platform-engineer-ts-sci-ci-poly-1dfb9fdbcfed?src=github-it-to-security) | GuidePoint Security | National Capital Region |  | 5+ years in cybersecurity, cloud security, or infrastructure engineering. | Sep 3 |
 | [Cyber Systems Security Engineering - SE0](https://cyberjobs.cc/jobs/cyber-systems-security-engineering-se0-18b8feb40a35?src=github-it-to-security) | Lockheed Martin | MD, United States | $91,200–$169,400/yr | No demonstrated experience is required (entry‑level position). | Aug 31 |
@@ -155,7 +154,7 @@
 | [SOC Analyst - Tier 1](https://cyberjobs.cc/jobs/soc-analyst-tier-1-280ebe7dea3a?src=github-it-to-security) | Methods | London, England, United Kingdom |  | This role is ideal for individuals looking to start or grow their career in cybersecurity | Jul 30 |
 | [Security Architecture Consultant](https://cyberjobs.cc/jobs/security-architecture-consultant-fa404031cea5?src=github-it-to-security) | Leonardo via hackajob | Bristol, United Kingdom |  | Are you a network, systems, cloud or software engineer looking to take the next step into cyber security consultancy? | Jun 9 |
 
-## Europe (35)
+## Europe (34)
 
 | Job | Employer | Where | Pay | What the employer accepts | Posted |
 | --- | --- | --- | --- | --- | --- |
@@ -178,7 +177,6 @@
 | [SecOps / IAM Engineer (Linux - LDAP)](https://cyberjobs.cc/jobs/secops-iam-engineer-linux-ldap-163764c4ed05?src=github-it-to-security) | ING | Madrid, Spain |  | You have at least 4–5 years of hands-on experience operating Linux systems, especially Red Hat 9 and 10. | Nov 24 |
 | [Cybersecurity Solutions Management – Administrator & Support Engineer](https://cyberjobs.cc/jobs/cybersecurity-solutions-management-administrator-support-engineer-3d96a7135278?src=github-it-to-security) | Thales | Lisbon |  | 4+ years of professional experience in cybersecurity, IT infrastructure, network administration or a related technical… | Nov 17 |
 | [SECURITY ANALYST (M/F/D) - Mandatory: German C1 (min.)](https://cyberjobs.cc/jobs/security-analyst-m-f-d-mandatory-german-c1-min-120c10d76c59?src=github-it-to-security) | Advens | Remote, Germany |  | Whatever your degree or background, we are above all looking for attitude, skills, values and motivation. | Nov 16 |
-| [Junior Information Security Consultant](https://cyberjobs.cc/jobs/junior-information-security-consultant-49a52ce2a991?src=github-it-to-security) | European Dynamics | Marousi, Attica, Greece |  | 1 to 3 years of foundational experience in IT or information security roles | Nov 14 |
 | [Técnico/a Seguridad Perimetral](https://cyberjobs.cc/jobs/tecnico-a-seguridad-perimetral-0ba45d96dfdf?src=github-it-to-security) | Logicalis Spain | Remote (Barcelona, Spain) |  | Experiencia previa en posiciones técnicas relacionadas con sistemas, redes o ciberseguridad. | Nov 13 |
 | [Ingénieur Intégration Applications de Cybersécurité OT H/F](https://cyberjobs.cc/jobs/ingenieur-integration-applications-de-cybersecurite-ot-h-f-bad70f9df002?src=github-it-to-security) | Thales | Vélizy-Villacoublay |  | dans les domaines de la cybersécurité, des réseaux ou de l’intégration de solutions de sécurité | Nov 11 |
 | [Application Security & Observability Engineer](https://cyberjobs.cc/jobs/application-security-observability-engineer-825d4aa5adae?src=github-it-to-security) | Allianz | Sofia- Srebarna 16, Bulgaria |  | 3+ years of experience in application security, DevSecOps, site reliability or a closely related IT field | Nov 10 |
