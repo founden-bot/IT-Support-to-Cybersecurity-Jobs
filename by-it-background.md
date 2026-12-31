@@ -1,13 +1,12 @@
 # Security postings explicitly welcoming IT support and administration
 
-174 jobs open across the US, Canada, UK, Ireland and Europe that quote IT support, help desk, systems administration, or related IT work in their own text. Updated December 31, 2026. [Back to README](README.md).
+173 jobs open across the US, Canada, UK, Ireland and Europe that quote IT support, help desk, systems administration, or related IT work in their own text. Updated December 31, 2026. [Back to README](README.md).
 
-## United States (114)
+## United States (113)
 
 | Job | Employer | Where | Pay | What the employer accepts | Posted |
 | --- | --- | --- | --- | --- | --- |
 | [Network Security Test Engineer](https://cyberjobs.cc/jobs/network-security-test-engineer-96ae0bbdb12f?src=github-it-to-security) | Lumen Technologies | Remote, OR, United States | $103,711–$138,281/yr | 10+ years of progressive experience in information security, network engineering, telecommunications, or security opera… | Dec 29 |
-| [Cyber Infrastructure Engineer 2](https://cyberjobs.cc/jobs/cyber-infrastructure-engineer-2-bc7fd884f0aa?src=github-it-to-security) | Darktrace | Remote (New York Office, United States; Rhode Island (… |  | have experience working as a Network, Cloud, OT or SOC Engineer (or similar role) | Dec 28 |
 | [Endpoint Vulnerability Engineer I](https://cyberjobs.cc/jobs/endpoint-vulnerability-engineer-i-140e1b28a314?src=github-it-to-security) | Foundation Medicine | Boston, MA +3 more | $78,320–$97,900/yr | 4+ years of experience in an IT support engineering function | Dec 28 |
 | [Information Security Analyst III - Cybersecurity Incident Response Team (CSIRT)](https://cyberjobs.cc/jobs/information-security-analyst-iii-cybersecurity-incident-response-team-csirt-c4af484ffc4e?src=github-it-to-security) | Frost Bank | San Antonio, TX, United States |  | 5+ years of experience in IT Operations or Information Security | Dec 27 |
 | [Operational Technology Security Engineer](https://cyberjobs.cc/jobs/operational-technology-security-engineer-db6ede8c1bdc?src=github-it-to-security) | Honda | Marysville, OH, United States |  | 0-2 years of experience with machine control networks / industrial control systems (ICS); basic understanding of commun… | Dec 25 |
@@ -206,11 +205,10 @@
 
 ## Open now for network administrators
 
-### United States (8)
+### United States (7)
 
 | Job | Employer | Where | Pay | What the employer accepts | Posted |
 | --- | --- | --- | --- | --- | --- |
-| [Cyber Infrastructure Engineer 2](https://cyberjobs.cc/jobs/cyber-infrastructure-engineer-2-bc7fd884f0aa?src=github-it-to-security) | Darktrace | Remote (New York Office, United States; Rhode Island (… |  | have experience working as a Network, Cloud, OT or SOC Engineer (or similar role) | Dec 28 |
 | [Associate Information Security Engineer](https://cyberjobs.cc/jobs/associate-information-security-engineer-770401ff3ce1?src=github-it-to-security) | Mayo Clinic | Rochester, MN, United States | $80,184–$112,257/yr | Associates degree in applicable field plus two (2) years experience OR high School diploma plus three (3) years experie… | Dec 28 |
 | [Cyber Security Data Protection Engineer (New or Recent Graduate)](https://cyberjobs.cc/jobs/cyber-security-data-protection-engineer-new-or-recent-graduate-63d6f9d9fe82?src=github-it-to-security) | BMO | Chicago, IL, USA | $55,000–$110,000/yr | Experience in information security or with systems and computer operations (e.g. Identity & Access Management, IT opera… | Dec 17 |
 | [Cybersecurity Engineer - Secure Service Edge (SSE)](https://cyberjobs.cc/jobs/cybersecurity-engineer-secure-service-edge-sse-3c05d0487fe9?src=github-it-to-security) | M&T Bank | Buffalo, NY | $80,900–$134,800/yr | Working knowledge of multiple, and proficiency with at least one Cyber tool, specific to function | Dec 17 |

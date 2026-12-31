@@ -1,6 +1,6 @@
 # IT Support & Sysadmin to Cybersecurity Jobs
 
-191 jobs currently open in the US, Canada, UK, Ireland and Europe where the employer's own posting accepts IT support, help desk, systems administration, or network administration work. Updated twice a day from live employer postings, last on **December 31, 2026**. Closed jobs leave the list automatically.
+190 jobs currently open in the US, Canada, UK, Ireland and Europe where the employer's own posting accepts IT support, help desk, systems administration, or network administration work. Updated twice a day from live employer postings, last on **December 31, 2026**. Closed jobs leave the list automatically.
 
 ## Match your exact daily IT work (interactive tool)
 
@@ -14,13 +14,12 @@ Tick what you already do in IT (Active Directory / Entra ID, Microsoft 365, endp
 
 ## Open now for IT support and help desk backgrounds
 
-15 jobs whose stated requirements are met by typical IT support and help desk work:
+14 jobs whose stated requirements are met by typical IT support and help desk work:
 
-### United States (11)
+### United States (10)
 
 | Job | Employer | Where | Pay | What the employer accepts | Posted |
 | --- | --- | --- | --- | --- | --- |
-| [Cyber Infrastructure Engineer 2](https://cyberjobs.cc/jobs/cyber-infrastructure-engineer-2-bc7fd884f0aa?src=github-it-to-security) | Darktrace | Remote (New York Office, United States; Rhode Island (… |  | have experience working as a Network, Cloud, OT or SOC Engineer (or similar role) | Dec 28 |
 | [Associate Information Security Engineer](https://cyberjobs.cc/jobs/associate-information-security-engineer-770401ff3ce1?src=github-it-to-security) | Mayo Clinic | Rochester, MN, United States | $80,184–$112,257/yr | Associates degree in applicable field plus two (2) years experience OR high School diploma plus three (3) years experie… | Dec 28 |
 | [Analyst Cybersecurity](https://cyberjobs.cc/jobs/analyst-cybersecurity-7b7565a7098f?src=github-it-to-security) | Jefferson Health | Montgomery County, PA |  | CompTIA A+ Certification - CompTIA | Dec 24 |
 | [Epic Security, User Access, and Provider Coordination Analyst, Day Shift, Epic Program](https://cyberjobs.cc/jobs/epic-security-user-access-and-provider-coordination-analyst-day-shift-epic-81307aec5656?src=github-it-to-security) | Adventist HealthCare | Gaithersburg, MD | $77,313.60–$117,873.60/yr | 3-5+ years of experience in healthcare IT security, identity and access management, or medical staff and credentialing… | Dec 22 |
@@ -48,13 +47,12 @@ Tick what you already do in IT (Active Directory / Entra ID, Microsoft 365, endp
 
 ## Open now for systems administrators
 
-23 jobs whose stated requirements are met by typical systems administration work:
+22 jobs whose stated requirements are met by typical systems administration work:
 
-### United States (18)
+### United States (17)
 
 | Job | Employer | Where | Pay | What the employer accepts | Posted |
 | --- | --- | --- | --- | --- | --- |
-| [Cyber Infrastructure Engineer 2](https://cyberjobs.cc/jobs/cyber-infrastructure-engineer-2-bc7fd884f0aa?src=github-it-to-security) | Darktrace | Remote (New York Office, United States; Rhode Island (… |  | have experience working as a Network, Cloud, OT or SOC Engineer (or similar role) | Dec 28 |
 | [Associate Information Security Engineer](https://cyberjobs.cc/jobs/associate-information-security-engineer-770401ff3ce1?src=github-it-to-security) | Mayo Clinic | Rochester, MN, United States | $80,184–$112,257/yr | Associates degree in applicable field plus two (2) years experience OR high School diploma plus three (3) years experie… | Dec 28 |
 | [Analyst Cybersecurity](https://cyberjobs.cc/jobs/analyst-cybersecurity-7b7565a7098f?src=github-it-to-security) | Jefferson Health | Montgomery County, PA |  | CompTIA A+ Certification - CompTIA | Dec 24 |
 | [Epic Security, User Access, and Provider Coordination Analyst, Day Shift, Epic Program](https://cyberjobs.cc/jobs/epic-security-user-access-and-provider-coordination-analyst-day-shift-epic-81307aec5656?src=github-it-to-security) | Adventist HealthCare | Gaithersburg, MD | $77,313.60–$117,873.60/yr | 3-5+ years of experience in healthcare IT security, identity and access management, or medical staff and credentialing… | Dec 22 |
@@ -90,7 +88,7 @@ Tick what you already do in IT (Active Directory / Entra ID, Microsoft 365, endp
 
 ## More employers welcoming IT backgrounds ([full list](by-it-background.md))
 
-174 jobs explicitly mention IT support, help desk, systems administration, or related IT experience in their own posting text. See [by-it-background.md](by-it-background.md) for the full list by region.
+173 jobs explicitly mention IT support, help desk, systems administration, or related IT experience in their own posting text. See [by-it-background.md](by-it-background.md) for the full list by region.
 
 ## Free tools for IT pros moving into security
 
