@@ -1,6 +1,6 @@
 # IT Support & Sysadmin to Cybersecurity Jobs
 
-190 jobs currently open in the US, Canada, UK, Ireland and Europe where the employer's own posting accepts IT support, help desk, systems administration, or network administration work. Updated twice a day from live employer postings, last on **December 31, 2026**. Closed jobs leave the list automatically.
+182 jobs currently open in the US, Canada, UK, Ireland and Europe where the employer's own posting accepts IT support, help desk, systems administration, or network administration work. Updated twice a day from live employer postings, last on **January 1, 2027**. Closed jobs leave the list automatically.
 
 ## Match your exact daily IT work (interactive tool)
 
@@ -14,9 +14,9 @@ Tick what you already do in IT (Active Directory / Entra ID, Microsoft 365, endp
 
 ## Open now for IT support and help desk backgrounds
 
-14 jobs whose stated requirements are met by typical IT support and help desk work:
+13 jobs whose stated requirements are met by typical IT support and help desk work:
 
-### United States (10)
+### United States (9)
 
 | Job | Employer | Where | Pay | What the employer accepts | Posted |
 | --- | --- | --- | --- | --- | --- |
@@ -27,7 +27,6 @@ Tick what you already do in IT (Active Directory / Entra ID, Microsoft 365, endp
 | [Cyber Security Data Protection Engineer (New or Recent Graduate)](https://cyberjobs.cc/jobs/cyber-security-data-protection-engineer-new-or-recent-graduate-63d6f9d9fe82?src=github-it-to-security) | BMO | Chicago, IL, USA | $55,000–$110,000/yr | Experience in information security or with systems and computer operations (e.g. Identity & Access Management, IT opera… | Dec 17 |
 | [Information Security Analyst II (Hybrid) - WashU IT](https://cyberjobs.cc/jobs/information-security-analyst-ii-hybrid-washu-it-e6990cf07ff1?src=github-it-to-security) | Washington University in St. Louis | Washington University Medical Campus | $75,200–$128,800/yr | Information Technology (3 Years) | Dec 8 |
 | [Cybersecurity Analyst - PII Compliance (Remote)](https://cyberjobs.cc/jobs/cybersecurity-analyst-pii-compliance-remote-6ce187f6e809?src=github-it-to-security) | The Home Depot | Remote (GEORGIA - VIRTUAL - GA01, United States) | $80,000–$120,000/yr | 0-2 | Dec 3 |
-| [IT Auditor](https://cyberjobs.cc/jobs/it-auditor-d1f6d133f8a0?src=github-it-to-security) | TIAA | Dallas, TX +5 more | $80,100–$104,000/yr | 1+ years of Audit and/or IT experience | Dec 2 |
 | [Cybersecurity Engineer](https://cyberjobs.cc/jobs/cybersecurity-engineer-2351f63b35c6?src=github-it-to-security) | Visa | US - Austin, TX | $112.100 | 2+ years of relevant work experience and a Bachelor's degree, OR 5+ years of relevant work experience. | Nov 9 |
 | [IAM Operations Analyst I](https://cyberjobs.cc/jobs/iam-operations-analyst-i-1ffd55aafbc0?src=github-it-to-security) | Upbound Group | Plano, TX |  | 1+ years of IT Support, Service Desk, IAM, or related technical support experience. | Oct 30 |
 
@@ -47,9 +46,9 @@ Tick what you already do in IT (Active Directory / Entra ID, Microsoft 365, endp
 
 ## Open now for systems administrators
 
-22 jobs whose stated requirements are met by typical systems administration work:
+21 jobs whose stated requirements are met by typical systems administration work:
 
-### United States (17)
+### United States (16)
 
 | Job | Employer | Where | Pay | What the employer accepts | Posted |
 | --- | --- | --- | --- | --- | --- |
@@ -62,7 +61,6 @@ Tick what you already do in IT (Active Directory / Entra ID, Microsoft 365, endp
 | [IAM Analyst Lead](https://cyberjobs.cc/jobs/iam-analyst-lead-9996350f9a04?src=github-it-to-security) | Upstart | Remote (United States \| Remote) | $123,300–$179,100/yr | 3+ years of experience in identity and access management, security operations, or a related technical role. | Dec 7 |
 | [Analyst/Associate, Information Security](https://cyberjobs.cc/jobs/analyst-associate-information-security-9e550b791680?src=github-it-to-security) | Cross River | Fort Lee, New Jersey, United States | $80,000–$120,000/yr | 1+ (Analyst) or 3+ (Associate) years of relevant experience in roles such as cybersecurity analyst, IT auditor, softwar… | Dec 4 |
 | [Cybersecurity Analyst - PII Compliance (Remote)](https://cyberjobs.cc/jobs/cybersecurity-analyst-pii-compliance-remote-6ce187f6e809?src=github-it-to-security) | The Home Depot | Remote (GEORGIA - VIRTUAL - GA01, United States) | $80,000–$120,000/yr | 0-2 | Dec 3 |
-| [IT Auditor](https://cyberjobs.cc/jobs/it-auditor-d1f6d133f8a0?src=github-it-to-security) | TIAA | Dallas, TX +5 more | $80,100–$104,000/yr | 1+ years of Audit and/or IT experience | Dec 2 |
 | [Senior Security Engineer (Corporate Security Management, Cross-Functional/Team Collaborat…](https://cyberjobs.cc/jobs/senior-security-engineer-corporate-security-management-cross-functional-team-0062ac19b1bd?src=github-it-to-security) | Oracle via hackajob | Nashville, United States | $80,100–$187,000/yr | Demonstrated ability to develop, maintain, and troubleshoot automation and scripts using Python, Bash, or similar langu… | Nov 26 |
 | [Okta Admin/ IAM Engineer / Onsite in Downtown Phoenix](https://cyberjobs.cc/jobs/okta-admin-iam-engineer-onsite-in-downtown-phoenix-79a0eddb552a?src=github-it-to-security) | Motion Recruitment | Phoenix, AZ, United States | $45–$55/hr | Hands-on experience administering and configuring Okta environments | Nov 23 |
 | [Cybersecurity Engineer](https://cyberjobs.cc/jobs/cybersecurity-engineer-2351f63b35c6?src=github-it-to-security) | Visa | US - Austin, TX | $112.100 | 2+ years of relevant work experience and a Bachelor's degree, OR 5+ years of relevant work experience. | Nov 9 |
@@ -88,7 +86,7 @@ Tick what you already do in IT (Active Directory / Entra ID, Microsoft 365, endp
 
 ## More employers welcoming IT backgrounds ([full list](by-it-background.md))
 
-173 jobs explicitly mention IT support, help desk, systems administration, or related IT experience in their own posting text. See [by-it-background.md](by-it-background.md) for the full list by region.
+165 jobs explicitly mention IT support, help desk, systems administration, or related IT experience in their own posting text. See [by-it-background.md](by-it-background.md) for the full list by region.
 
 ## Free tools for IT pros moving into security
 
