@@ -1,8 +1,8 @@
 # Security postings explicitly welcoming IT support and administration
 
-165 jobs open across the US, Canada, UK, Ireland and Europe that quote IT support, help desk, systems administration, or related IT work in their own text. Updated January 1, 2027. [Back to README](README.md).
+164 jobs open across the US, Canada, UK, Ireland and Europe that quote IT support, help desk, systems administration, or related IT work in their own text. Updated January 1, 2027. [Back to README](README.md).
 
-## United States (106)
+## United States (105)
 
 | Job | Employer | Where | Pay | What the employer accepts | Posted |
 | --- | --- | --- | --- | --- | --- |
@@ -104,7 +104,6 @@
 | [Specialist, Network Security Analyst](https://cyberjobs.cc/jobs/specialist-network-security-analyst-a87936c16c2d?src=github-it-to-security) | Prudential Financial | Newark, NJ, USA | $89,000–$147,000/yr | Applied experience in cybersecurity, network engineering, security analytics, risk analysis, or a related technical dis… | Sep 21 |
 | [Network Security Engineer](https://cyberjobs.cc/jobs/network-security-engineer-6aef8a6880c3?src=github-it-to-security) | Cerebras Systems | Sunnyvale, CA |  | 7+ years of experience in network security, network engineering, cloud security, or infrastructure security. | Sep 8 |
 | [Illumio Zero Trust Segmentation Platform Engineer - TS/SCI CI Poly](https://cyberjobs.cc/jobs/illumio-zero-trust-segmentation-platform-engineer-ts-sci-ci-poly-1dfb9fdbcfed?src=github-it-to-security) | GuidePoint Security | National Capital Region |  | 5+ years in cybersecurity, cloud security, or infrastructure engineering. | Sep 3 |
-| [Cyber Systems Security Engineering - SE0](https://cyberjobs.cc/jobs/cyber-systems-security-engineering-se0-18b8feb40a35?src=github-it-to-security) | Lockheed Martin | MD, United States | $91,200–$169,400/yr | No demonstrated experience is required (entry‑level position). | Aug 31 |
 | [Network Security Engineer - Palo Alto (Remote)](https://cyberjobs.cc/jobs/network-security-engineer-palo-alto-remote-8030358a5184?src=github-it-to-security) | Myriad360 | Remote (New York City) | $140,000–$150,000/yr | 4-7 years of experience in network security, firewall engineering, or enterprise networking, including hands-on project… | Aug 24 |
 | [Zero Trust Engineer - Lead (R-00205)](https://cyberjobs.cc/jobs/zero-trust-engineer-lead-r-00205-b7fdefa175f1?src=github-it-to-security) | True Zero Technologies | Remote (United States) |  | Five or more years of systems, security, cloud, network, identity, or application engineering experience. | Aug 19 |
 | [Security Administrator](https://cyberjobs.cc/jobs/security-administrator-d4bd9f3c2738?src=github-it-to-security) | AegisAI | Remote (United States) |  | If you're coming from help desk or IT support and want a real path into security operations, this is that path. | Aug 18 |
