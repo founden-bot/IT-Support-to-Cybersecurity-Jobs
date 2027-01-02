@@ -1,6 +1,6 @@
 # IT Support & Sysadmin to Cybersecurity Jobs
 
-181 jobs currently open in the US, Canada, UK, Ireland and Europe where the employer's own posting accepts IT support, help desk, systems administration, or network administration work. Updated twice a day from live employer postings, last on **January 1, 2027**. Closed jobs leave the list automatically.
+216 jobs currently open in the US, Canada, UK, Ireland and Europe where the employer's own posting accepts IT support, help desk, systems administration, or network administration work. Updated twice a day from live employer postings, last on **January 2, 2027**. Closed jobs leave the list automatically.
 
 ## Match your exact daily IT work (interactive tool)
 
@@ -14,12 +14,13 @@ Tick what you already do in IT (Active Directory / Entra ID, Microsoft 365, endp
 
 ## Open now for IT support and help desk backgrounds
 
-13 jobs whose stated requirements are met by typical IT support and help desk work:
+14 jobs whose stated requirements are met by typical IT support and help desk work:
 
-### United States (9)
+### United States (10)
 
 | Job | Employer | Where | Pay | What the employer accepts | Posted |
 | --- | --- | --- | --- | --- | --- |
+| [Cybersecurity Analyst II \| Change Management Enablement](https://cyberjobs.cc/jobs/cybersecurity-analyst-ii-change-management-enablement-788ca64e09e3?src=github-it-to-security) | The Home Depot | Remote (GEORGIA - VIRTUAL - GA01, United States) |  | Experience with cybersecurity or IT change management, including reviewing and assessing change requests before product… | Dec 30 |
 | [Associate Information Security Engineer](https://cyberjobs.cc/jobs/associate-information-security-engineer-770401ff3ce1?src=github-it-to-security) | Mayo Clinic | Rochester, MN, United States | $80,184–$112,257/yr | Associates degree in applicable field plus two (2) years experience OR high School diploma plus three (3) years experie… | Dec 28 |
 | [Analyst Cybersecurity](https://cyberjobs.cc/jobs/analyst-cybersecurity-7b7565a7098f?src=github-it-to-security) | Jefferson Health | Montgomery County, PA |  | CompTIA A+ Certification - CompTIA | Dec 24 |
 | [Epic Security, User Access, and Provider Coordination Analyst, Day Shift, Epic Program](https://cyberjobs.cc/jobs/epic-security-user-access-and-provider-coordination-analyst-day-shift-epic-81307aec5656?src=github-it-to-security) | Adventist HealthCare | Gaithersburg, MD | $77,313.60–$117,873.60/yr | 3-5+ years of experience in healthcare IT security, identity and access management, or medical staff and credentialing… | Dec 22 |
@@ -52,6 +53,7 @@ Tick what you already do in IT (Active Directory / Entra ID, Microsoft 365, endp
 
 | Job | Employer | Where | Pay | What the employer accepts | Posted |
 | --- | --- | --- | --- | --- | --- |
+| [Cybersecurity Analyst II \| Change Management Enablement](https://cyberjobs.cc/jobs/cybersecurity-analyst-ii-change-management-enablement-788ca64e09e3?src=github-it-to-security) | The Home Depot | Remote (GEORGIA - VIRTUAL - GA01, United States) |  | Experience with cybersecurity or IT change management, including reviewing and assessing change requests before product… | Dec 30 |
 | [Associate Information Security Engineer](https://cyberjobs.cc/jobs/associate-information-security-engineer-770401ff3ce1?src=github-it-to-security) | Mayo Clinic | Rochester, MN, United States | $80,184–$112,257/yr | Associates degree in applicable field plus two (2) years experience OR high School diploma plus three (3) years experie… | Dec 28 |
 | [Analyst Cybersecurity](https://cyberjobs.cc/jobs/analyst-cybersecurity-7b7565a7098f?src=github-it-to-security) | Jefferson Health | Montgomery County, PA |  | CompTIA A+ Certification - CompTIA | Dec 24 |
 | [Epic Security, User Access, and Provider Coordination Analyst, Day Shift, Epic Program](https://cyberjobs.cc/jobs/epic-security-user-access-and-provider-coordination-analyst-day-shift-epic-81307aec5656?src=github-it-to-security) | Adventist HealthCare | Gaithersburg, MD | $77,313.60–$117,873.60/yr | 3-5+ years of experience in healthcare IT security, identity and access management, or medical staff and credentialing… | Dec 22 |
@@ -67,7 +69,6 @@ Tick what you already do in IT (Active Directory / Entra ID, Microsoft 365, endp
 | [System Development Engineer, Customer Logistics Security (CLS) Detection Engineering](https://cyberjobs.cc/jobs/system-development-engineer-customer-logistics-security-cls-detection-ce3cf65c2ba1?src=github-it-to-security) | Amazon | Austin, TX, United States | $129,200–$174,800/yr | Experience in automating, deploying, and supporting large-scale infrastructure | Oct 29 |
 | [Cloud Security Engineer](https://cyberjobs.cc/jobs/cloud-security-engineer-978ba1a2d3d5?src=github-it-to-security) | DPR Construction | Atlanta, GA; Greenville +7 more |  | 2–4 years of experience in security engineering or related technical experience required. | Oct 13 |
 | [DevSecOps Security Engineer](https://cyberjobs.cc/jobs/devsecops-security-engineer-121c71171a4c?src=github-it-to-security) | DPR Construction | Atlanta, GA; Greenville +7 more |  | 2–4 years of experience in security engineering or related technical experience required. | Oct 13 |
-| [System Development Engineer, Amazon Foundational Security Services (AFSS)](https://cyberjobs.cc/jobs/system-development-engineer-amazon-foundational-security-services-afss-b74420fda789?src=github-it-to-security) | Amazon | Seattle, WA, United States | $99,100–$160,000/yr | Experience in automating, deploying, and supporting infrastructure | Sep 1 |
 
 ### United Kingdom and Ireland (1)
 
@@ -86,7 +87,7 @@ Tick what you already do in IT (Active Directory / Entra ID, Microsoft 365, endp
 
 ## More employers welcoming IT backgrounds ([full list](by-it-background.md))
 
-164 jobs explicitly mention IT support, help desk, systems administration, or related IT experience in their own posting text. See [by-it-background.md](by-it-background.md) for the full list by region.
+200 jobs explicitly mention IT support, help desk, systems administration, or related IT experience in their own posting text. See [by-it-background.md](by-it-background.md) for the full list by region.
 
 ## Free tools for IT pros moving into security
 
